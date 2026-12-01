@@ -81,7 +81,7 @@ let
 
   src = fetchurl {
     url = tibiaUrl;
-    hash = "sha256-N/PeOWTAYG/2PZRbU6w1VaQ60vSam7w4Og3IHQ6xZR8=";
+    hash = "sha256-TFFd7AHob706tM5E6YrErceUGe67siHwqL5r2mkrNhY=";
     curlOptsList = curlOpts;
   };
 
